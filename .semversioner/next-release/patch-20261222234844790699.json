@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Use absolute GitHub links in the graphrag-llm PyPI README."
+}
